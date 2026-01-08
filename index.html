@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      list-style: none;
+      text-decoration: none;
+    }
+
+    :root {
+      --green : hsl(75, 94%, 57%);
+      --White: hsl(0, 0%, 100%);
+      --Grey-700: hsl(0, 0%, 20%);
+      --Grey-800: hsl(0, 0%, 12%);
+      --Grey-900: hsl(0, 0%, 8%);
+    }
+
+    body {
+      font-family: 'Inter';
+      background-color: var(--Grey-900);
+      color: var(--White);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      padding: 20px;
+    }
+
+    .links-card {
+      background-color: var(--Grey-800);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px;
+      margin-bottom: 56px;
+      gap: 24px;
+    }
+
+    .links-card-avatar {
+      border-radius: 50%;
+      width: 100px;
+    }
+
+    .links-card-title {
+      text-align: center;
+    }
+
+    .links-card-title h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .links-card-title h3 {
+      font-size: 16px;
+      color: var(--green);
+    }
+
+    .links-card-description {
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .links-list {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .links-list a {
+      background-color: var(--Grey-700);
+      padding: 12px 24px;
+      border-radius: 8px;
+      width: 250px;
+      color: var(--White);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .links-list a:hover {
+      background-color: var(--green);
+      color: var(--Grey-900);
+    }
+
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="links-card">
+    <img class="links-card-avatar" src="./assets/images/avatar-jessica.jpeg" alt="Jessica Randall Avatar">
+    <div class="links-card-title">
+      <h1>Jessica Randall</h1>
+      <h3>London, United Kingdom</h3>
+    </div>
+    <p class="links-card-description">"Front-end developer and avid reader."</p>
+    <div class="links-list">
+      <a href="#">GitHub</a>
+      <a href="#">Frontend Mentor</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Martin</a>.
+  </div>
+</body>
+</html>
